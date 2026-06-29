@@ -1,0 +1,7 @@
+# Baseline dev tools so every session is ready to build.
+ruff
+pytest
+ipython
+requests
+httpx
+rich
